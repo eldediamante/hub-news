@@ -1,1 +1,2 @@
-v0.9: menu de origen y clase propio.
+v0.9.6: ahora el servidor
+se llama RPG.
